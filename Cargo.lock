@@ -93,12 +93,12 @@ checksum = "f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527"
 
 [[package]]
 name = "clx"
-version = "3.0.5"
+version = "3.0.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c680ee8c44bf5dabebb3c9be19a2ffe737977a5e5f10f4983dc0b190a1c0b15a"
+checksum = "5e00a7f11db35311cd8e1f2146690dfdd20d0f632ae6460fccadcbeedaf5d2ef"
 dependencies = [
  "console",
- "nix 0.31.4",
+ "nix",
  "serde",
  "serde_json",
  "strum",
@@ -141,7 +141,7 @@ dependencies = [
  "indexmap",
  "indicatif",
  "log",
- "nix 0.32.0",
+ "nix",
  "terminal_size",
  "test-log",
  "thiserror",
@@ -323,18 +323,6 @@ dependencies = [
  "libc",
  "wasi",
  "windows-sys",
-]
-
-[[package]]
-name = "nix"
-version = "0.31.4"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2bc81ce8148d3b4f3274da811f11cdd824ae661ee4ef732cdb229825cf5be7f7"
-dependencies = [
- "bitflags",
- "cfg-if",
- "cfg_aliases",
- "libc",
 ]
 
 [[package]]
