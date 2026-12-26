@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.1.8](https://github.com/jdx/ensembler/compare/v1.1.7...v1.1.8) - 2026-12-26
+
+### Other
+
+- *(deps)* update rust crate indexmap to v2.15.0 ([#195](https://github.com/jdx/ensembler/pull/195))
+- *(deps)* update rust crate tokio to v1.54.2 ([#194](https://github.com/jdx/ensembler/pull/194))
+- *(deps)* update serde_json to 1.0.157 to fix audit advisories ([#191](https://github.com/jdx/ensembler/pull/191))
+- *(deps)* update rust crate console to v0.16.8 ([#187](https://github.com/jdx/ensembler/pull/187))
+- *(deps)* update rust crate clx to v3.0.7 ([#186](https://github.com/jdx/ensembler/pull/186))
+- *(deps)* update rust crate clx to v3.0.6 ([#183](https://github.com/jdx/ensembler/pull/183))
+- fix beta clippy lints ([#178](https://github.com/jdx/ensembler/pull/178))
+
 ## [1.1.7](https://github.com/jdx/ensembler/compare/v1.1.6...v1.1.7) - 2026-11-27
 
 ### Fixed
