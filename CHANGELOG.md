@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.0](https://github.com/jdx/ensembler/compare/v1.1.7...v2.0.0) - 2026-12-31
+
+### Before you upgrade
+
+- **Breaking:** Accept clx 4 progress jobs ([#202](https://github.com/jdx/ensembler/pull/202))
+
 ## [1.1.7](https://github.com/jdx/ensembler/compare/v1.1.6...v1.1.7) - 2026-11-27
 
 ### Fixed
