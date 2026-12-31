@@ -7,7 +7,7 @@ homepage = "https://github.com/jdx/ensembler"
 documentation = "https://docs.rs/ensembler"
 license = "MIT"
 description = "A library for running commands and reporting progress"
-rust-version = "1.88.0"
+rust-version = "1.97.0"
 include = ["/LICENSE", "/README.md", "/src/**", "/examples/**"]
 
 [lib]
@@ -20,7 +20,7 @@ progress = ["dep:clx"]
 
 [dependencies]
 aho-corasick = "1"
-clx = { version = "3", optional = true }
+clx = { version = "4", optional = true }
 console = "0.16"
 indexmap = "2"
 indicatif = "0.18"

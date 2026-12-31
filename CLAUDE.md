@@ -47,7 +47,7 @@ Tests are in `tests/integration.rs`. All tests are async using `#[tokio::test]`.
 
 ## Important Constraints
 
-- MSRV is Rust 1.88.0 - don't use newer language features
+- MSRV is Rust 1.97.0 - don't use newer language features
 - Never build with `--release` flag
 
 ## Releases
