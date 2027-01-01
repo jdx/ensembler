@@ -102,9 +102,9 @@ checksum = "f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527"
 
 [[package]]
 name = "clx"
-version = "4.0.0"
+version = "4.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b62acf91fae654323c68e17f2fb3b8410d7ee796f928dc95e6912ca2e87c4d17"
+checksum = "68dbefdf295e1c3c419c35e6b451e28436704a17246f89fcef82bb8209471f37"
 dependencies = [
  "console",
  "ctrlc",
