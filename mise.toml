@@ -6,8 +6,13 @@ run = [
 ]
 
 [tools]
+gh-actions-lock = "latest"
 "cargo:cargo-msrv" = "latest"
 # hk.pkl loads its schema from the hk binary (hk:/Config.pkl); the tools float and are resolved by mise.lock.
 hk = { version = "latest", minimum_release_age = "0s" }
 arbitre = { version = "latest", minimum_release_age = "0s" }
 pkl = "latest"
+
+[upgrade_prs]
+extends = "git::https://github.com/jdx/workflows.git//upgrade-prs.toml"
+schedule = "friday"
